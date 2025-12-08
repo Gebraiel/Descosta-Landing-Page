@@ -35,6 +35,9 @@
         .slider img.active{
             opacity: 1;
         }
+        nav.active{
+            transform: translateX(-100%);
+        }
       </style>
 </head>
 <body class="min-h-screen overflow-hidden">
@@ -48,8 +51,9 @@
         <div class="container">
           <div class="nav-wrapper flex  justify-between items-center">
             <a href="#" class="logo uppercase italic text-xl font-playfair-display font-bold">Decosta</a>
-            <nav class="hidden md:block">
-                <ul class="flex gap-5">
+            <nav class="absolute md:relative h-full md:h-auto bg-white md:bg-transparent z-1 px-5 py-15 w-1/2 md:p-0 md:w-auto translate-x-full md:translate-x-0 right-0 top-0 md:block duration-700">
+                <button class="close-btn md:hidden block absolute right-5 text-xl top-5 cursor-pointer">X</button>
+                <ul class="flex md:flex-row flex-col gap-5">
                     <li class="nav-item uppercase tracking-widest cursor-pointer font-bold">Home</li>
                     <li class="nav-item uppercase tracking-widest cursor-pointer font-bold">About</li>
                     <li class="nav-item uppercase tracking-widest cursor-pointer font-bold">Gallery</li>
@@ -57,7 +61,7 @@
                     <li class="nav-item uppercase tracking-widest cursor-pointer font-bold">Contact</li>
                 </ul>
             </nav>
-            <button class="flex justify-center items-center md:hidden w-5 h-4 border-t-2 border-b-2 border-black"><span class="w-full h-[2px] bg-black block"></span></button>
+            <button class="menu-btn flex justify-center items-center md:hidden w-5 h-4 border-t-2 border-b-2 border-black z-0 cursor-pointer"><span class="w-full h-[2px] bg-black block"></span></button>
           </div>
           
         </div>

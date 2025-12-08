@@ -18,7 +18,7 @@ tl.from(".logo",{
     opacity:0,
     duration:0.7
 })
-tl.from('.nav-item',{
+tl.from('.nav-item,.menu-btn',{
     opacity:0,
     y:-10,
     duration:0.5,
@@ -46,3 +46,12 @@ setInterval(()=>{
     images[nextIndex].classList.add('active')
     index = (index+1) % images.length;
 },5000)
+
+const menuButton = document.querySelector('.menu-btn');
+const nav = document.querySelector('header nav');
+menuButton.addEventListener('click',()=>{
+  nav.classList.add('active')
+  console.log('click')
+})
+const closeButton = document.querySelector('.close-btn')
+closeButton.addEventListener('click',()=>nav.classList.remove('active'))
